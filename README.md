@@ -4,7 +4,7 @@
   <img src="screenshot.jpg" alt="LiquidGlassMark 效果图" width="400"/>
 </p>
 
-**LiquidGlassMark** 是一款原生 Android 应用，为照片和 Motion Photo（实况照片）添加液态玻璃风格水印。
+**LiquidGlassMark** 是一款原生 Android 应用，为照片和 Motion Photo（实况照片）添加液态玻璃风格水印。此README.md没有及时更新，仅供参考，具体请结合源码进行判断。
 
 ## 功能特性
 
